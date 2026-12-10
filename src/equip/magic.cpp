@@ -145,7 +145,7 @@ namespace equip {
         RE::TESBoundObject* obj = nullptr;
         auto left = 0;
         for (auto potential_items = util::player::get_inventory(a_player, RE::FormType::Scroll);
-             const auto& [item, inv_data] : potential_items) {
+            const auto& [item, inv_data] : potential_items) {
             if (const auto& [num_items, entry] = inv_data; entry->object->formID == a_form->formID) {
                 obj = item;
                 left = num_items;
