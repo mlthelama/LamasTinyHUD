@@ -6,5 +6,5 @@
 	url = https://github.com/nothings/stb.git
 [submodule "extern/CommonLibSSE-NG"]
 	path = extern/CommonLibSSE-NG
-	url = https://github.com/mlthelama/CommonLibSSE.git
+  url = https://github.com/alandtse/CommonLibSSE-NG.git
 	branch = ng

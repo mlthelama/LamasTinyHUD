@@ -80,13 +80,13 @@ void message_callback(SKSE::MessagingInterface::Message* msg) {
     }
 }
 
-EXTERN_C [[maybe_unused]] __declspec(dllexport) bool SKSEAPI SKSEPlugin_Load(const SKSE::LoadInterface* a_skse) {
+EXTERN_C [[maybe_unused]] __declspec(dllexport) bool __cdecl SKSEPlugin_Load(const SKSE::LoadInterface* a_skse) {
     init_logger();
 
     logger::info("{} loading"sv, Version::PROJECT);
     logger::info("Game version {}", a_skse->RuntimeVersion().string());
 
-    Init(a_skse);
+    Init(a_skse, false);
 
     SKSE::AllocTrampoline(14 * 3);
 
@@ -117,7 +117,7 @@ EXTERN_C [[maybe_unused]] __declspec(dllexport) constinit auto SKSEPlugin_Versio
     return v;
 }();
 
-EXTERN_C [[maybe_unused]] __declspec(dllexport) bool SKSEAPI
+EXTERN_C [[maybe_unused]] __declspec(dllexport) bool __cdecl
     SKSEPlugin_Query(const SKSE::QueryInterface* a_skse, SKSE::PluginInfo* pluginInfo) {
     pluginInfo->name = SKSEPlugin_Version.pluginName;
     pluginInfo->infoVersion = SKSE::PluginInfo::kVersion;
