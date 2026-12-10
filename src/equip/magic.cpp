@@ -40,7 +40,8 @@ namespace equip {
                     logger::warn(
                         "power/shout {} is equipped, will only cast spell in elden mode if shout slot is empty. return."sv,
                         selected_power->GetName());
-                    RE::DebugNotification("Shout Slot not Empty, Skipping Spellcast");
+                    //RE::DebugNotification("Shout Slot not Empty, Skipping Spellcast");
+                    //too replace call with new implementation probably SendHUDMessag probably SendHUDMessagee
                     return;
                 }
             }
@@ -80,9 +81,11 @@ namespace equip {
                 return;
             }
 
-            actor->AsActorValueOwner()->RestoreActorValue(RE::ACTOR_VALUE_MODIFIER::kDamage,
+           /*actor->AsActorValueOwner()->RestoreActorValue(RE::ACTOR_VALUE_MODIFIER::kDamage,
                 RE::ActorValue::kMagicka,
-                -cost);
+                -cost);*/
+            //todo check
+            actor->AsActorValueOwner()->DamageActorValue(RE::ActorValue::kMagicka, cost);
 
             //could trigger an animation here
             //might need to set some things
