@@ -382,8 +382,8 @@ namespace processing {
         return item;
     }
 
-    void game_menu_setting::write_notification(const std::string& a_string) { 
-        //RE::DebugNotification(a_string.c_str()); 
+    void game_menu_setting::write_notification(const std::string& a_string) {
+        //RE::DebugNotification(a_string.c_str());
         //todo replace call with new implementation probably SendHUDMessage
     }
 
