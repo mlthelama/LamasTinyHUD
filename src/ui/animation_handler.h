@@ -31,7 +31,7 @@ namespace ui {
             this->single_frame_time = duration / static_cast<float>(length);
         };
 
-        virtual void animate_action(float){};
+        virtual void animate_action(float) {};
         virtual bool is_over() { return current_frame >= length; }
         ImVec2 center;
         ImVec2 size;
@@ -62,7 +62,7 @@ namespace ui {
             uint32_t a_b_color,
             float a_duration,
             uint32_t a_length)
-            : animation(a_center, a_size, a_angle, a_alpha, a_r_color, a_g_color, a_b_color, a_duration, a_length){};
+            : animation(a_center, a_size, a_angle, a_alpha, a_r_color, a_g_color, a_b_color, a_duration, a_length) {};
         void animate_action(float a_delta_time) override {
             if (!is_over()) {
                 this->delta_time += a_delta_time;

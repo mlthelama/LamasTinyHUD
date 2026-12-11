@@ -601,7 +601,7 @@ namespace handle {
         auto* player = RE::PlayerCharacter::GetSingleton();
         a_count = 0;
         for (auto potential_items = util::player::get_inventory(player, RE::FormType::AlchemyItem);
-             const auto& [item, inv_data] : potential_items) {
+            const auto& [item, inv_data] : potential_items) {
             const auto& [num_items, entry] = inv_data;
             auto alchemy_item = item->As<RE::AlchemyItem>();
             if (alchemy_item->IsPoison() || alchemy_item->IsFood()) {
