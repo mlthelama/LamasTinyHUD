@@ -81,7 +81,7 @@ namespace equip {
                 return;
             }
 
-           /*actor->AsActorValueOwner()->RestoreActorValue(RE::ACTOR_VALUE_MODIFIER::kDamage,
+            /*actor->AsActorValueOwner()->RestoreActorValue(RE::ACTOR_VALUE_MODIFIER::kDamage,
                 RE::ActorValue::kMagicka,
                 -cost);*/
             //todo check
