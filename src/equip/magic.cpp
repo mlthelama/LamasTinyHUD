@@ -41,7 +41,7 @@ namespace equip {
                         "power/shout {} is equipped, will only cast spell in elden mode if shout slot is empty. return."sv,
                         selected_power->GetName());
                     //RE::DebugNotification("Shout Slot not Empty, Skipping Spellcast");
-                    //too replace call with new implementation probably SendHUDMessag probably SendHUDMessagee
+                    //todo replace call with new implementation probably SendHUDMessage
                     return;
                 }
             }

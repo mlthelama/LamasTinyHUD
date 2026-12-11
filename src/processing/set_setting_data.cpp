@@ -560,7 +560,8 @@ namespace processing {
             a_position_setting->page,
             static_cast<uint32_t>(a_position_setting->position),
             a_slot_setting->form ? util::string_util::int_to_hex(a_slot_setting->form->formID) : "null");
-        RE::DebugNotification(log_string.c_str());
+        //RE::DebugNotification(log_string.c_str());
+        //todo replace call with new implementation probably SendHUDMessage
         logger::trace("{}"sv, log_string);
 
         if (mcm::get_elden_demon_souls()) {

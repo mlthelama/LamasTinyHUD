@@ -382,7 +382,10 @@ namespace processing {
         return item;
     }
 
-    void game_menu_setting::write_notification(const std::string& a_string) { RE::DebugNotification(a_string.c_str()); }
+    void game_menu_setting::write_notification(const std::string& a_string) { 
+        //RE::DebugNotification(a_string.c_str()); 
+        //todo replace call with new implementation probably SendHUDMessage
+    }
 
     bool game_menu_setting::already_used(const RE::TESForm* a_form,
         const handle::position_setting::position_type a_position,

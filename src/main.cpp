@@ -111,7 +111,7 @@ EXTERN_C [[maybe_unused]] __declspec(dllexport) constinit auto SKSEPlugin_Versio
     v.AuthorName(Version::AUTHOR);
     v.AuthorEmail(Version::EMAIL);
     v.PluginVersion({ Version::MAJOR, Version::MINOR, Version::PATCH, Version::BETA });
-    v.UsesAddressLibrary(true);
+    v.UsesAddressLibrary();
     v.CompatibleVersions({ SKSE::RUNTIME_SSE_LATEST });
     v.UsesNoStructs();
     return v;
